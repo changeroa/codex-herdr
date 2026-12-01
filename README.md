@@ -9,6 +9,8 @@ If you want Codex in your code editor (VS Code, Cursor, Windsurf), <a href="http
 
 ---
 
+For local Herdr panes, use the official standalone CLI. See the [Herdr migration instructions](scripts/herdr/README.md) for existing custom installations.
+
 ## Quickstart
 
 ### Installing and running Codex CLI
