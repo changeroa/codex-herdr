@@ -1,3 +1,8 @@
 #!/bin/sh
-# Compatibility entry point for callers using the former Herdr package path.
-exec "$HOME/.codex/packages/standalone/current/bin/codex" "$@"
+# Use the installer's public launcher even when the old Herdr bin directory is on PATH.
+official="$HOME/.local/bin/codex"
+if [ "$0" -ef "$official" ]; then
+    echo "Install the official standalone Codex CLI at $official before using this launcher." >&2
+    exit 126
+fi
+exec "$official" "$@"
